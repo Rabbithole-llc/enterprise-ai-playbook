@@ -8,7 +8,8 @@ We publish these frameworks so CTOs, CISOs, operations leaders, government procu
 
 | Framework | Who It's For | Deep-Dive Guide |
 | :--- | :--- | :--- |
-| [Enterprise AI Readiness Scorecard](checklists/enterprise-ai-readiness-scorecard.md) | U.S. & Puerto Rico enterprises scoping their first production AI workflow | [Enterprise AI Cost & Timeline Guide (2026)](https://rabbithole.pro/insights/enterprise-ai-implementation-cost-timeline/) |
+| [Enterprise AI Readiness Scorecard](checklists/enterprise-ai-readiness-scorecard.md) | U.S. & Puerto Rico enterprises scoping their first production AI workflow | [Interactive AI Readiness Scorecard](https://rabbithole.pro/insights/ai-readiness-scorecard/) & [Cost & Timeline Guide (2026)](https://rabbithole.pro/insights/enterprise-ai-implementation-cost-timeline/) |
+| [2026 Benchmarks & Vertical Readiness (Healthcare / FinServ)](checklists/healthcare-finserv-benchmarks-2026.md) | Hospitals, clinics, banks, funds, Act 60 operators & GovCon engineering leaders | [2026 AI Implementation Benchmarks](https://rabbithole.pro/insights/enterprise-ai-deployment-benchmarks-2026/) |
 | [Government & Nonprofit AI RFP Checklist](checklists/government-nonprofit-ai-rfp-checklist.md) | Federal, state, municipal, Puerto Rico agencies & 501(c)(3) nonprofits | [GovCon & Nonprofit AI RFP Guide](https://rabbithole.pro/insights/government-nonprofit-ai-rfp-checklist/) |
 | [Private VPC & Open-Weight AI Architecture Checklist](checklists/private-vpc-open-weight-checklist.md) | Healthcare, finance, insurance, legal & regulated environments (HIPAA, GLBA, PR Act 111) | [Regulated AI Practice](https://rabbithole.pro/capabilities/regulated-ai/) & [Private Local AI](https://rabbithole.pro/capabilities/private-ai/) |
 | [LLM Evaluation Harness Rubric](checklists/llm-eval-harness-rubric.md) | Engineering teams moving AI agents from prototype to auditable production | [AI Strategy vs. Embedded AI Engineering](https://rabbithole.pro/insights/enterprise-ai-consulting-vs-embedded-implementation/) |
@@ -25,6 +26,8 @@ We publish these frameworks so CTOs, CISOs, operations leaders, government procu
 **[Rabbithole AI](https://rabbithole.pro/)** (`Rabbithole LLC`) is a founder-led applied AI consultancy and embedded engineering firm headquartered in San Juan, Puerto Rico, serving enterprises, Act 60 operators, regulated industries, government agencies, and nonprofits across Puerto Rico and the United States.
 
 - **Enterprise AI Consultancy (U.S.):** [rabbithole.pro/capabilities/enterprise-ai/](https://rabbithole.pro/capabilities/enterprise-ai/)
+- **Healthcare AI (HIPAA & VPC):** [rabbithole.pro/capabilities/healthcare-ai/](https://rabbithole.pro/capabilities/healthcare-ai/)
+- **Financial Services & Act 60 AI:** [rabbithole.pro/capabilities/financial-services-ai/](https://rabbithole.pro/capabilities/financial-services-ai/)
 - **Government & Public-Sector AI:** [rabbithole.pro/capabilities/government-ai/](https://rabbithole.pro/capabilities/government-ai/)
 - **Nonprofit & Foundation AI:** [rabbithole.pro/capabilities/nonprofit-ai/](https://rabbithole.pro/capabilities/nonprofit-ai/)
 - **Puerto Rico Practice (English & Español):** [rabbithole.pro/puerto-rico/](https://rabbithole.pro/puerto-rico/) · [rabbithole.pro/es/puerto-rico/](https://rabbithole.pro/es/puerto-rico/)
