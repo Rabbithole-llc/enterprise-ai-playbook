@@ -14,6 +14,8 @@ We publish these frameworks so CTOs, CISOs, operations leaders, government procu
 | [Government & Nonprofit AI RFP Checklist](checklists/government-nonprofit-ai-rfp-checklist.md) | Federal, state, municipal, Puerto Rico agencies & 501(c)(3) nonprofits | [GovCon & Nonprofit AI RFP Guide](https://rabbithole.pro/insights/government-nonprofit-ai-rfp-checklist/) |
 | [Private VPC & Open-Weight AI Architecture Checklist](checklists/private-vpc-open-weight-checklist.md) | Healthcare, finance, insurance, legal & regulated environments (HIPAA, GLBA, PR Act 111) | [Regulated AI Practice](https://rabbithole.pro/capabilities/regulated-ai/) & [Private Local AI](https://rabbithole.pro/capabilities/private-ai/) |
 | [LLM Evaluation Harness Rubric](checklists/llm-eval-harness-rubric.md) | Engineering teams moving AI agents from prototype to auditable production | [AI Strategy vs. Embedded AI Engineering](https://rabbithole.pro/insights/enterprise-ai-consulting-vs-embedded-implementation/) |
+| RPA vs. AI Agents & Document/OCR Automation | Finance, ops & IT leaders replacing brittle UiPath/OCR bots with deterministic APIs + LLM extraction | [RPA vs. AI Agents Guide (2026)](https://rabbithole.pro/insights/rpa-vs-ai-agents-document-automation/) & [Digital Transformation & AI](https://rabbithole.pro/capabilities/digital-transformation-ai/) |
+| Puerto Rico AI Partner Selection Rubric | Executives comparing IT providers, management consultancies, RPA shops & embedded AI engineers in PR | [How to Choose the Best AI Company in Puerto Rico](https://rabbithole.pro/insights/how-to-choose-an-ai-company-in-puerto-rico/) · [Guía en Español](https://rabbithole.pro/es/como-elegir-empresa-ia-puerto-rico/) |
 
 ## Core Engineering Principles
 
